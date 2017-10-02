@@ -1,0 +1,1 @@
+Google Maps API would be used to handle the provision of the location of the users.
