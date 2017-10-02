@@ -1,0 +1,1 @@
+A web server can easily be created with the help of the Eclipse IDE. After the creation of the new "Spring Starter Project", the application can be run as "Spring Boot App". Then, the tomcat would start on port 8080.
