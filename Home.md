@@ -1,5 +1,5 @@
 # Welcome to the Fall2017Swe573-ace wiki!
-The aim of the project is to provide a service that helps users to sell or rent their second hand books.
+## The aim of the project is to provide a service that helps users to sell or rent their second-hand books.
 
-You can use the sidebar on the right to access more detailed information.
+## You can use the sidebar on the right to access more detailed information.
 ![My Unicorn](http://mattforney.com/wp-content/uploads/2014/07/book-stores.png)
