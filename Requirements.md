@@ -1,4 +1,4 @@
-1) User Sign Up:
+## 1) User Sign Up:
 To sign up, the user should provide his/her name, surname, e-mail and password information. After the confirmation e-mail s/he can sign in to the website with his/her user account.
 
 2) Book Profile:
