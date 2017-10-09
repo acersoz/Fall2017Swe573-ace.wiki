@@ -2,7 +2,8 @@
 To sign up, the user should provide his/her name, surname, e-mail and password information. After the confirmation e-mail s/he can sign in to the website with his/her user account.
 
 ### 2) Book Profile:
-There are two different kinds of users of the website, standard user and the administrator. Only the administrator can create new book profiles but the users can suggest new book profiles that are not available on the website. The book profile should always include the name, author and publisher information. The administrator can prefer to provide further information related with the available editions, content and etc. Users can rate, tag and comment on the book profile. Average rating of the book, 5 most popular tags, number of users tag the same and the comments can be seen on the book profile page. The book profile also contains the related ad information.
+There are two different kinds of users of the website, standard user and the administrator.
+Only the administrator can create new book profiles but the users can suggest new book profiles that are not available on the website. The book profile should always include the name, author and publisher information. The administrator can prefer to provide further information related with the available editions, content and etc. Users can rate, tag and comment on the book profile. Average rating of the book, 5 most popular tags, number of users tag the same and the comments can be seen on the book profile page. The book profile also contains the related ad information.
 
 ### 3) Author Profile:
 The author profile contains the information about the related book profiles with the author. The users can comment on and tag the author profiles too. The difference between the author and the book profile is that users cannot suggest new author profiles. It is adequate to request a new book profile, then the profile of the author of the book is also created.
