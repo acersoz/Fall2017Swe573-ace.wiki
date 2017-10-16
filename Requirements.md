@@ -17,6 +17,15 @@
 * **3.8)** The user should be able to see the Google Books page of the related book if it is available.
 
 
+### 4) Author Profile:
+* **4.1)** Author profile should be automatically created after the administrator created the first book profile of the author.
+* **4.2)** The administrator can prefer to provide further information related with the biography of the author, his/her impacts and etc.
+* **4.3)** The author profile should contain the information about the book profiles of the author.
+* **4.4)** The users can comment on, rate and tag the author profiles.
+* **4.5)** Average rating of the author, 5 most popular tags, number of users tag the same and the comments should be seen on the author profile page.
+* **4.6)** The author profile should contain the related ad information.
+
+
 ### 3) :
 * **3.1)**
 * **3.2)**
