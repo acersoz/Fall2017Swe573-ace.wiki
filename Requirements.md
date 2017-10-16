@@ -1,3 +1,9 @@
+### 1) User Sign Up:	
+1.1	The user should provide his/her first name, last name, e-mail and password information to sign up.
+1.2	The user should get a confirmation e-mail after s/he provided his information to sign up.
+1.3	The user should be able to sign in to the website with his/her user account after s/he confirmed the confirmation e-mail.
+
+
 ### 1) User Sign Up:
 To sign up, the user should provide his/her name, surname, e-mail and password information. After the confirmation e-mail s/he can sign in to the website with his/her user account.
 
