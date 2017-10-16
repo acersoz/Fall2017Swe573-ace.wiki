@@ -26,6 +26,21 @@
 * **4.6)** The author profile should contain the related ad information.
 
 
+### 5) :
+* **5.1)** The user should be able to post as much as ads s/he wants.
+* **5.2)** The mandatory information to be provided is the name, author and the publisher of the book, whether the book is for sale or rent, price, possible delivery types and the location of the owner of the ad.
+* **5.3)** To provide further information about the book, the user can refer to the book profile of the website or the Google Books profile.
+* **5.4)** If the user refers to the book profile of the website, the name, author and the publisher of the book automatically determined and cannot be changed by the user.
+* **5.5)** If the user does not refer to the book profile but refers to the Google Books profile, author and the publisher of the book automatically determined and cannot be changed by the user.
+* **5.6)** The user should be able to upload pictures or add description for the ad.	
+* **5.7)** The user can tag the ad by selecting from the available ones.
+* **5.8)** After two users agreed on the payment and the delivery the status of the ad became "Agreed".
+* **5.9)** To make the ad status "Agreed", the owner of the ad should add the interested user to the ad as agreed user.
+* **5.10)** For the sales scenario, after the agreed user received the book, s/he should make the status of the ad "Closed" by updating the relevant part of the ad.	
+* **5.11)** For the rent scenario, after the agreed user received the book, s/he should make the status of the ad "Rented" by updating the relevant part of the ad.
+* **5.12)** For the rent scenario, after the owner of the book received the rented book, s/he should make the status of the ad "Closed" or "Open" depending on his/her desire.
+
+
 ### 3) :
 * **3.1)**
 * **3.2)**
