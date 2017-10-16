@@ -1,9 +1,11 @@
 ### Sign Up Page
-![acf0db75a95b43d7ac97e405cfe632cd](https://user-images.githubusercontent.com/26817917/31324623-3d9a1c0e-acbd-11e7-87c7-7469e9c26a59.png)
+![welcome](https://user-images.githubusercontent.com/26817917/31620377-c6d64096-b29f-11e7-915a-e0d5fac06206.png)
 ### Book Profile
-![bookprofile](https://user-images.githubusercontent.com/26817917/31325774-76d16e80-acc9-11e7-8378-50ea96489176.png)
+![book_profile](https://user-images.githubusercontent.com/26817917/31620403-d6ec420a-b29f-11e7-9c70-f54323f67ddd.png)
+### Author Profile
+![author_profile](https://user-images.githubusercontent.com/26817917/31620449-f3ea6a44-b29f-11e7-9dbf-263ef2b29971.png)
 ### New Ad
-![newad](https://user-images.githubusercontent.com/26817917/31334872-c33befc8-acf8-11e7-865b-0afcb4cc2f97.png)
+![new_ad](https://user-images.githubusercontent.com/26817917/31620497-0bebf6da-b2a0-11e7-8a3f-2fa12fd6d54c.png)
 ### User Profile
-![user](https://user-images.githubusercontent.com/26817917/31344540-ab265efa-ad1b-11e7-937c-025abbf6df2f.png)
+![user_profile](https://user-images.githubusercontent.com/26817917/31620508-16e1b322-b2a0-11e7-90db-28517e207088.png)
 
