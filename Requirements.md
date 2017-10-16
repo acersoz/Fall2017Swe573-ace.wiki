@@ -6,17 +6,7 @@
 ### 2) User Types:
 * **2.1)** There should be two different kinds of users of the website, standard user and the administrator.
 
-### 3) :	
-* **3.1)**
-* **3.2)**
-* **3.3)**	
-* **3.4)**
-* **3.5)**
-* **3.6)**	
-* **3.7)**
-* **3.8)**
-
-### 3) :	
+### 3) Book Profile:
 * **3.1)** Only the administrator should be able to create new book profiles.
 * **3.2)** The standard users can suggest new book profiles that are not available on the website.
 * **3.3)** The book profile should always include the name, author and publisher information.
@@ -26,6 +16,16 @@
 * **3.7)** The book profile should contain the related ad information.
 * **3.8)** The user should be able to see the Google Books page of the related book if it is available.
 
+
+### 3) :
+* **3.1)**
+* **3.2)**
+* **3.3)**	
+* **3.4)**
+* **3.5)**
+* **3.6)**	
+* **3.7)**
+* **3.8)**
 
 ### 1) User Sign Up:
 To sign up, the user should provide his/her name, surname, e-mail and password information. After the confirmation e-mail s/he can sign in to the website with his/her user account.
