@@ -8,7 +8,7 @@
 
 ### 3) Book Profile:
 * **3.1)** Only the administrator should be able to create new book profiles.
-** **3.1.1)** Only the administrator should be able to create new book profiles.
+ * **3.1.1)** Only the administrator should be able to create new book profiles.
 * **3.2)** The standard users can suggest new book profiles that are not available on the website.
 * **3.3)** The book profile should always include the name, author and publisher information.
 * **3.4)** The administrator can prefer to provide further information related with the available editions, content and etc.
