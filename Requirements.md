@@ -13,9 +13,9 @@
   * **3.1.3)** The administrator shall provide the publisher of the book to create a new book profile.
   * **3.1.4)** The administrator shall be able to select Google Books reference when s/he is creating a new book profile.
   * **3.1.5)** The system shall set name to the book profile when the administrator selects Google Books during the creation of the book profile.
-  * **3.1.5)** The system shall set author to the book profile when the administrator selects Google Books during the creation of the book profile.
-  * **3.1.5)** The system shall set publisher to the book profile when the administrator selects Google Books during the creation of the book profile.
-* **3.2)** The standard users can suggest new book profiles that are not available on the website.
+  * **3.1.6)** The system shall set author to the book profile when the administrator selects Google Books during the creation of the book profile.
+  * **3.1.7)** The system shall set publisher to the book profile when the administrator selects Google Books during the creation of the book profile.
+* **3.2)** The user shall be able to request new book profiles that are not available on the website.
 * **3.4)** The administrator can prefer to provide further information related with the available editions, content and etc.
 * **3.5)** Users can comment on, rate and tag and the book profile.
 * **3.6)** Average rating of the book, 5 most popular tags, number of users tag the same and the comments should be seen on the book profile page.
