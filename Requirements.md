@@ -15,12 +15,39 @@
   * **3.1.5)** The system shall set name to the book profile when the administrator selects Google Books during the creation of the book profile.
   * **3.1.6)** The system shall set author to the book profile when the administrator selects Google Books during the creation of the book profile.
   * **3.1.7)** The system shall set publisher to the book profile when the administrator selects Google Books during the creation of the book profile.
+  * **3.1.8)** The system shall prevent the creation of the book profiles with the same name, author and the publisher.
+  * **3.1.9)** The administrator shall be able to add information about the available editions to the book profile.
+  * **3.1.10)** The administrator shall be able to add information about the content to the book profile.
+  * **3.1.11)** The administrator shall not be able to update the name of the book profile.
+  * **3.1.12)** The administrator shall not be able to update the author of the book profile.
+  * **3.1.13)** The administrator shall not be able to update the publisher of the book profile.
+  * **3.1.14)** The administrator shall be able to update the rest.
+  * **3.1.15)** The administrator shall not be able to delete the book profile.
 * **3.2)** The user shall be able to request new book profiles that are not available on the website.
-* **3.4)** The administrator can prefer to provide further information related with the available editions, content and etc.
-* **3.5)** Users can comment on, rate and tag and the book profile.
-* **3.6)** Average rating of the book, 5 most popular tags, number of users tag the same and the comments should be seen on the book profile page.
-* **3.7)** The book profile should contain the related ad information.
-* **3.8)** The user should be able to see the Google Books page of the related book if it is available.
+  * **3.2.1)** The user shall provide the name of the book to request a new book profile.
+  * **3.2.2)** The user shall provide the author of the book to request a new book profile.
+  * **3.2.3)** The user shall provide the publisher of the book to request a new book profile.
+  * **3.2.4)** The user shall be able to select Google Books reference when s/he is requesting a new book profile.
+  * **3.2.5)** The system shall set name to the book profile when the user selects Google Books during the request of the book profile.
+  * **3.2.6)** The system shall set author to the book profile when the user selects Google Books during the request of the book profile.
+  * **3.2.7)** The system shall set publisher to the book profile when the user selects Google Books during the request of the book profile.
+  * **3.2.8)** The administrator shall be able to see all book profile requests.
+    * **3.2.8.1)** The administrator shall be able to sort book profile requests.
+    * **3.2.8.2)** The administrator shall be able to filter book profile requests.
+    * **3.2.8.3)** The administrator shall be able to approve book profile requests.
+      * **3.2.8.3.1)** The administrator shall be able to edit the book profile information before the approval.
+      * **3.2.8.3.2)** The system shall create the book profile after the approval.
+    * **3.2.8.3)** The administrator shall be able to reject book profile requests.
+* **3.3)** The user shall be able to comment on the book profile.
+* **3.4)** The user shall be able to rate the book profile.
+* **3.5)** The user shall be able to tag the book profile.
+* **3.6)** The user shall be able to see the comments of the book profile.
+* **3.7)** The user shall be able to see the average rating of the book profile.
+* **3.8)** The user shall be able to see the tags of the book profile with their counts.
+* **3.9)** The user shall be able to see the related ads with the book profile.
+*  * **3.9.1)** The user shall be able to sort these ads.
+*  * **3.9.2)** The user shall be able to filter these ads.
+* **3.10)** The user shall be able to see the Google Books reference of the book profile if it is available.
 
 ### 4) Author Profile:
 * **4.1)** Author profile should be automatically created after the administrator created the first book profile of the author.
@@ -55,14 +82,6 @@
 ### 7) Tag Request:
 * **7.1)** Only the administrator should be able to create new tags to be used.
 * **7.2)** The standard users can suggest new tags that are not available on the website.
-
-### 8) Private Messages:
-* **8.1)** After a user decided to buy or rent a book, s/he should contact with the owner of the ad by sending private messages.
-* **8.2)** All users should be able to send private messages to other users for another purposes like asking a question or informing about something.
-
-### 9) Entertainment Groups:
-* **9.1)** A user can create an entertainment group about a specific subject and invite other users to the group.
-* **9.2)** These groups should be more likely to be the multi-user version of the private messages.
 
 ### 10) Private/Public Information:
 * **10.1)** The users can decide on how much information on their user profiles will be available to public. They have three different alternatives on each part of their user profile. They can make it visible to everybody(users and guests), they can make it visible only to users or they can make it visible nobody(this option can be used only for the e-mail information).
