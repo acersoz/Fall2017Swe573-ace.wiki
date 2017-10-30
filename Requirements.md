@@ -1,3 +1,7 @@
+* Item 1
+* Item 2
+ * Item 2a
+
 ### 1) User Sign Up:	
 * **1.1)** The user should provide his/her first name, last name, e-mail and password information to sign up.
 * **1.2)** The user should get a confirmation e-mail after s/he provided his information to sign up.
