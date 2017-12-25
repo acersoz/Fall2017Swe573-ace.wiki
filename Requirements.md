@@ -82,14 +82,13 @@
   * **5.1.10)** The user shall be able to upload pictures to new ad.
   * **5.1.11)** The user shall be able to add description to new ad.
   * **5.1.12)** The user shall be able to tag the new ad.
-* **5.1)** The user shall be able to request to buy/rent book ad.
-* **5.8)** After two users agreed on the payment and the delivery the status of the ad became "Agreed".
-* **5.9)** To make the ad status "Agreed", the owner of the ad should add the interested user to the ad as agreed user.
-* **5.10)** For the sales scenario, after the agreed user received the book, s/he should make the status of the ad "Closed" by updating the relevant part of the ad.	
-* **5.11)** For the rent scenario, after the agreed user received the book, s/he should make the status of the ad "Rented" by updating the relevant part of the ad.
-* **5.12)** For the rent scenario, after the owner of the book received the rented book, s/he should make the status of the ad "Closed" or "Open" depending on his/her desire.
-
-
+* **5.2)** The user shall be able to mark the ad of another user that s/he is interested on the ad if the owner did not accept any interest.
+* **5.3)** The  owner of the ad shall be able to accept the request of the interested user.
+  * **5.3.1)** The owner and the interested user shall be able to complain each other after the acceptance of the interest.
+    * **5.3.1.1)** The owner shall be able to complain the interested user for non-payment.
+    * **5.3.1.2)** The owner shall be able to complain the interested user for not returning back the rented book.
+    * **5.3.1.3)** The interested user shall be able to complain the owner for not sending the book.
+* **5.4)** The  owner of the ad shall be able reject the request of the interested user.
 ### 6) User Profile:
 * **6.1)** Users can add their favorite books(Google Books or Book Profiles of Website) and tags to their user profiles.
 * **6.2)** Users can add comments to other user profile pages.
