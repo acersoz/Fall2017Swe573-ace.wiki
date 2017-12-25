@@ -47,6 +47,7 @@
 *  * **3.9.1)** The user shall be able to sort these ads.
 *  * **3.9.2)** The user shall be able to filter these ads.
 * **3.10)** The user shall be able to see the Google Books reference of the book profile if it is available.
+* **3.11)** The user shall be able to search book profiles using book name, author name and publisher name.
 
 ### 4) Author Profile:
 * **4.1)** Author profile should be automatically created after the administrator created the first book profile of the author.
