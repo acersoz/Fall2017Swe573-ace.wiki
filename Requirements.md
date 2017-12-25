@@ -94,8 +94,3 @@
 
 ### 10) Private/Public Information:
 * **10.1)** The users can decide on how much information on their user profiles will be available to public. They have three different alternatives on each part of their user profile. They can make it visible to everybody(users and guests), they can make it visible only to users or they can make it visible nobody(this option can be used only for the e-mail information).
-
-### 11) Homepage:
-* **11.1)** The users should see most related ads with themselves on the homepage.
-* **11.2)** The users should be able to filter the ads in terms of tags, ratings and etc.
-* **11.2)** The users should be able to sort the ads in terms of their dates and ratings.
