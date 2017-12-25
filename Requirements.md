@@ -52,24 +52,19 @@
 * **3.11)** The user shall be able to search book profiles using book name, author name and publisher name.
 
 ### 4) Author Profile:
-* **3.1)** The system
-  * **3.1.1)** The administrator shall provide the name of the book to create a new book profile.
-  * **3.1.2)** The administrator shall provide the author of the book to create a new book profile.
-  * **3.1.3)** The administrator shall provide the publisher of the book to create a new book profile.
-  * **3.1.4)** The administrator shall be able to select Google Books reference when s/he is creating a new book profile.
-  * **3.1.5)** The system shall set name to the book profile when the administrator selects Google Books during the creation of the book profile.
-  * **3.1.6)** The system shall set author to the book profile when the administrator selects Google Books during the creation of the book profile.
-  * **3.1.7)** The system shall set publisher to the book profile when the administrator selects Google Books during the creation of the book profile.
-  * **3.1.8)** The system shall prevent the creation of the book profiles with the same name, author and the publisher.
-  * **3.1.9)** The administrator shall be able to add information about the available editions to the book profile.
-  * **3.1.10)** The administrator shall be able to add information about the content to the book profile.
-  * **3.1.11)** The administrator shall be able to update the information of the book profile information except the name, author and publisher of the book.
-* **4.1)** Author profile should be automatically created after the administrator created the first book profile of the author.
-* **4.2)** The administrator can prefer to provide further information related with the biography of the author, his/her impacts and etc.
-* **4.3)** The author profile should contain the information about the book profiles of the author.
-* **4.4)** The users can comment on, rate and tag the author profiles.
-* **4.5)** Average rating of the author, 5 most popular tags, number of users tag the same and the comments should be seen on the author profile page.
-* **4.6)** The author profile should contain the related ad information.
+* **4.1)** The system shall create the author profile/s when the first book profile of the author is created.
+  * **4.1.1)** The administrator shall be able to add information about the biography of the author to the author profile.
+  * **4.1.2)** The administrator shall be able to update the biography of the author.
+* **4.2)** The user shall be able to comment on the author profile.
+* **4.3)** The user shall be able to rate the author profile.
+* **4.4)** The user shall be able to tag the author profile.
+* **4.5)** The user shall be able to see the comments of the author profile.
+* **4.6)** The user shall be able to see the average rating of the author profile.
+* **4.7)** The user shall be able to see the tags of the author profile with their counts.
+* **4.8)** The user shall be able to see the related ads with the author profile.
+*  * **4.8.1)** The user shall be able to sort these ads.
+*  * **4.8.2)** The user shall be able to filter these ads.
+* **4.9)** The user shall be able to search author profiles using author name.
 
 ### 5) Posting a New Ad:
 * **5.1)** The user should be able to post as much as ads s/he wants.
