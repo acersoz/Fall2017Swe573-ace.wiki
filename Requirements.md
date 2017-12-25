@@ -2,8 +2,9 @@
 * **1.1)** The user shall provide his/her first name, last name, username, e-mail and password information to sign up.
 * **1.2)** The system shall control the other users with the same username and e-mail.
 * **1.3)** The system shall give warning to the user that the username or e-mail provided is used.
-* **1.3)** The user shall get a confirmation e-mail after s/he provided his information to sign up if the username and e-mail provided is appropriate.
-* **1.3)** The user shall be able to sign in to the website as a standard user with his/her user account after s/he confirmed the confirmation e-mail.
+* **1.4)** The user shall get a confirmation e-mail after s/he provided his information to sign up if the username and e-mail provided is appropriate.
+* **1.5)** The system shall create user profile after the user confirmed the confirmation e-mail.
+* **1.6)** The user shall be able to sign in to the website as a standard user with his/her user account after s/he confirmed the confirmation e-mail.
 
 ### 2) User Types:
 * **2.1)** The developers of the software shall be able to create administrator user.
@@ -89,16 +90,16 @@
     * **5.3.1.2)** The owner shall be able to complain the interested user for not returning back the rented book.
     * **5.3.1.3)** The interested user shall be able to complain the owner for not sending the book.
 * **5.4)** The  owner of the ad shall be able reject the request of the interested user.
+
 ### 6) User Profile:
-* **6.1)** Users can add their favorite books(Google Books or Book Profiles of Website) and tags to their user profiles.
-* **6.2)** Users can add comments to other user profile pages.
-* **6.3)** The owner of the user profile can reply the comments of other users on his/her user profile.	
-* **6.4)** If a user has a previous shopping relationship with another, s/he can rate the profile of the other.
-* **6.5)** The ads related with the user can be seen on the user profile page.
+* **6.1)** User shall be able to update all information on his/her user profile except the username and e-mail.
+* **6.2)** User shall be able to add favorite books to his/her user profile.
+* **6.3)** User shall be able to add favorite tags to his/her user profile.
+* **6.4)** User shall be able to add comments to other user profile pages.
+* **6.5)** User shall be able to reply the added comments on user profile pages.
+* **6.6)** User shall be able to rate other user profiles if they have previous shopping relationship.
+* **6.7)** User shall be able to see the related ads of another user.
 
 ### 7) Tag Request:
-* **7.1)** Only the administrator should be able to create new tags to be used.
-* **7.2)** The standard users can suggest new tags that are not available on the website.
-
-### 10) Private/Public Information:
-* **10.1)** The users can decide on how much information on their user profiles will be available to public. They have three different alternatives on each part of their user profile. They can make it visible to everybody(users and guests), they can make it visible only to users or they can make it visible nobody(this option can be used only for the e-mail information).
+* **7.1)** The administrator shall be able to create new tags.
+* **7.2)** The user shall be able to suggest new tags that are not available on the website.
