@@ -18,8 +18,7 @@
   * **3.1.8)** The system shall prevent the creation of the book profiles with the same name, author and the publisher.
   * **3.1.9)** The administrator shall be able to add information about the available editions to the book profile.
   * **3.1.10)** The administrator shall be able to add information about the content to the book profile.
-  * **3.1.14)** The administrator shall be able to update the information of the book profile information except the name, author and publisher of the book.
-  * **3.1.15)** The administrator shall not be able to delete the book profile.
+  * **3.1.11)** The administrator shall be able to update the information of the book profile information except the name, author and publisher of the book.
 * **3.2)** The user shall be able to request new book profiles that are not available on the website.
   * **3.2.1)** The user shall provide the name of the book to request a new book profile.
   * **3.2.2)** The user shall provide the author of the book to request a new book profile.
@@ -34,6 +33,7 @@
     * **3.2.8.3)** The administrator shall be able to approve book profile requests.
       * **3.2.8.3.1)** The administrator shall be able to edit the book profile information before the approval.
       * **3.2.8.3.2)** The system shall create the book profile after the approval.
+      * **3.2.8.3.3)** The system shall create the author profile after the approval if the profile is not available.
     * **3.2.8.3)** The administrator shall be able to reject book profile requests.
 * **3.3)** The user shall be able to comment on the book profile.
 * **3.4)** The user shall be able to rate the book profile.
