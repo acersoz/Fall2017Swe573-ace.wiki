@@ -67,13 +67,22 @@
 * **4.9)** The user shall be able to search author profiles using author name.
 
 ### 5) Posting a New Ad:
-* **5.1)** The user should be able to post as much as ads s/he wants.
-* **5.2)** The mandatory information to be provided is the name, author and the publisher of the book, whether the book is for sale or rent, price, possible delivery types and the location of the owner of the ad.
-* **5.3)** To provide further information about the book, the user can refer to the book profile of the website or the Google Books profile.
-* **5.4)** If the user refers to the book profile of the website, the name, author and the publisher of the book automatically determined and cannot be changed by the user.
-* **5.5)** If the user does not refer to the book profile but refers to the Google Books profile, author and the publisher of the book automatically determined and cannot be changed by the user.
-* **5.6)** The user should be able to upload pictures or add description for the ad.	
-* **5.7)** The user can tag the ad by selecting from the available ones.
+* **5.1)** The user shall be able to post a book ad.
+  * **5.1.1)** The user shall provide book information to create a new ad.
+    * **5.1.1.1)** The user shall select related book to create a new ad if the book profile is available.
+    * **5.1.1.2)** The user shall provide the book name to create a new ad if the book profile is not available.
+  * **5.1.2)** The user shall provide the author name to create a new ad if the book profile is not available.
+  * **5.1.3)** The user shall provide the publisher name to create a new ad if the book profile is not available.
+  * **5.1.4)** The user shall provide the publisher name to create a new ad if the book profile is not available.
+  * **5.1.5)** The user shall select whether the book is for sale or rent to create a new ad.
+  * **5.1.6)** The user shall provide price to create a new ad.
+  * **5.1.7)** The user shall provide possible delivery types to create a new ad.
+  * **5.1.8)** The user shall provide his/her location to create a new ad.
+  * **5.1.9)** The user shall be able to add Google Books reference to new ad.
+  * **5.1.10)** The user shall be able to upload pictures to new ad.
+  * **5.1.11)** The user shall be able to add description to new ad.
+  * **5.1.12)** The user shall be able to tag the new ad.
+* **5.1)** The user shall be able to request to buy/rent book ad.
 * **5.8)** After two users agreed on the payment and the delivery the status of the ad became "Agreed".
 * **5.9)** To make the ad status "Agreed", the owner of the ad should add the interested user to the ad as agreed user.
 * **5.10)** For the sales scenario, after the agreed user received the book, s/he should make the status of the ad "Closed" by updating the relevant part of the ad.	
