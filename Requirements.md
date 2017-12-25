@@ -7,7 +7,7 @@
 * **2.1)** There should be two different kinds of users of the website, standard user and the administrator.
 
 ### 3) Book Profile:
-* **3.1)** Only the administrator shall be able to create new book profiles.
+* **3.1)** The administrator shall be able to create new book profiles.
   * **3.1.1)** The administrator shall provide the name of the book to create a new book profile.
   * **3.1.2)** The administrator shall provide the author of the book to create a new book profile.
   * **3.1.3)** The administrator shall provide the publisher of the book to create a new book profile.
@@ -18,10 +18,7 @@
   * **3.1.8)** The system shall prevent the creation of the book profiles with the same name, author and the publisher.
   * **3.1.9)** The administrator shall be able to add information about the available editions to the book profile.
   * **3.1.10)** The administrator shall be able to add information about the content to the book profile.
-  * **3.1.11)** The administrator shall not be able to update the name of the book profile.
-  * **3.1.12)** The administrator shall not be able to update the author of the book profile.
-  * **3.1.13)** The administrator shall not be able to update the publisher of the book profile.
-  * **3.1.14)** The administrator shall be able to update the rest.
+  * **3.1.14)** The administrator shall be able to update the information of the book profile information except the name, author and publisher of the book.
   * **3.1.15)** The administrator shall not be able to delete the book profile.
 * **3.2)** The user shall be able to request new book profiles that are not available on the website.
   * **3.2.1)** The user shall provide the name of the book to request a new book profile.
