@@ -12,6 +12,8 @@
 * **3.1)** The administrator shall be able to create new book profiles.
   * **3.1.1)** The administrator shall provide the name of the book to create a new book profile.
   * **3.1.2)** The administrator shall provide the author of the book to create a new book profile.
+    * **3.2.2.1)** The administrator shall select or multi-select related author profile/s if related author profile/s is/are available.
+    * **3.2.2.2)** The administrator shall provide the name of the author/s if related author profile/s is/are not available.
   * **3.1.3)** The administrator shall provide the publisher of the book to create a new book profile.
   * **3.1.4)** The administrator shall be able to select Google Books reference when s/he is creating a new book profile.
   * **3.1.5)** The system shall set name to the book profile when the administrator selects Google Books during the creation of the book profile.
@@ -50,6 +52,18 @@
 * **3.11)** The user shall be able to search book profiles using book name, author name and publisher name.
 
 ### 4) Author Profile:
+* **3.1)** The system
+  * **3.1.1)** The administrator shall provide the name of the book to create a new book profile.
+  * **3.1.2)** The administrator shall provide the author of the book to create a new book profile.
+  * **3.1.3)** The administrator shall provide the publisher of the book to create a new book profile.
+  * **3.1.4)** The administrator shall be able to select Google Books reference when s/he is creating a new book profile.
+  * **3.1.5)** The system shall set name to the book profile when the administrator selects Google Books during the creation of the book profile.
+  * **3.1.6)** The system shall set author to the book profile when the administrator selects Google Books during the creation of the book profile.
+  * **3.1.7)** The system shall set publisher to the book profile when the administrator selects Google Books during the creation of the book profile.
+  * **3.1.8)** The system shall prevent the creation of the book profiles with the same name, author and the publisher.
+  * **3.1.9)** The administrator shall be able to add information about the available editions to the book profile.
+  * **3.1.10)** The administrator shall be able to add information about the content to the book profile.
+  * **3.1.11)** The administrator shall be able to update the information of the book profile information except the name, author and publisher of the book.
 * **4.1)** Author profile should be automatically created after the administrator created the first book profile of the author.
 * **4.2)** The administrator can prefer to provide further information related with the biography of the author, his/her impacts and etc.
 * **4.3)** The author profile should contain the information about the book profiles of the author.
