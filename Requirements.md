@@ -1,10 +1,12 @@
 ### 1) User Sign Up:	
-* **1.1)** The user should provide his/her first name, last name, e-mail and password information to sign up.
-* **1.2)** The user should get a confirmation e-mail after s/he provided his information to sign up.
-* **1.3)** The user should be able to sign in to the website with his/her user account after s/he confirmed the confirmation e-mail.
+* **1.1)** The user shall provide his/her first name, last name, username, e-mail and password information to sign up.
+* **1.2)** The system shall control the other users with the same username and e-mail.
+* **1.3)** The system shall give warning to the user that the username or e-mail provided is used.
+* **1.3)** The user shall get a confirmation e-mail after s/he provided his information to sign up if the username and e-mail provided is appropriate.
+* **1.3)** The user shall be able to sign in to the website as a standard user with his/her user account after s/he confirmed the confirmation e-mail.
 
 ### 2) User Types:
-* **2.1)** There should be two different kinds of users of the website, standard user and the administrator.
+* **2.1)** The developers of the software shall be able to create administrator user.
 
 ### 3) Book Profile:
 * **3.1)** The administrator shall be able to create new book profiles.
