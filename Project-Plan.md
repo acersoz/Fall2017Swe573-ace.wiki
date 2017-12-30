@@ -7,8 +7,9 @@
 | Deployment - Testing | 25.12.2017 |
 
 During the project, time spent on each day is calculated and saved. However, there are two problems related with the project plan. In the first place, these spent times did not assigned exactly to specific tasks while working. That is why probable tasks are included. In addition, estimated times are not determined exactly before each task.
-| Milestone   |      Due Date      |
-|----------|:-------------:|
+
+| Milestone   |      Due Date      |      Due Date      |      Due Date      |      Due Date      |
+|----------|:-------------:|:-------------:|:-------------:|:-------------:|
 | Research on Web Server | 1 | 19.9.2017 | 45 | 45 |
 | Research on Web Server | 1 | 20.9.2017 | 51 | 96 |
 | Preparing Github Wiki, Project Decisions(Scope, Tools, API), Spring Online Course | 2 | 25.9.2017 | 28 | 124 |
