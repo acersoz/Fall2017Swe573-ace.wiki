@@ -39,7 +39,7 @@ During the project, time spent on each day is calculated and saved. However, the
 | Implementation | 13 | 16.12.2017 | 245 | 2918 |
 | Implementation | 14 | 20.12.2017 | 49 | 2967 |
 | Implementation | 14 | 21.12.2017 | 70 | 3037 |
-| Implementation | 14 | 22.12.2017 | 180 | 3217 |
+| Deployment | 14 | 22.12.2017 | 180 | 3217 |
 | Implementation | 14 | 23.12.2017 | 279 | 3496 |
 | Implementation | 14 | 24.12.2017 | 347 | 3843 |
 | Implementation | 14 | 25.12.2017 | 124 | 3967 |
