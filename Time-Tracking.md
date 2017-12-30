@@ -1,6 +1,6 @@
 
 
-During the project, time spent on each day is calculated and saved. However, there are two problems related with the project plan. In the first place, these spent times did not assigned exactly to specific tasks while working. That is why probable tasks are included. In addition, estimated times are not determined exactly before each task. However, the estimated times are added on a seperate table for different steps of the project.
+During the project, time spent on each day is calculated and saved. However, there are two problems related with the project plan. In the first place, these spent times did not assigned exactly to specific tasks while working. That is why probable tasks are included. In addition, estimated times are not determined exactly before each task.
 
 | Possible Tasks   |      Week      |      Date      |      Actual Minutes      |      Cumulative Minutes      |
 |----------|:-------------:|:-------------:|:-------------:|:-------------:|
