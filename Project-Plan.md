@@ -5,3 +5,5 @@
 | Integrating Interfaces - Studying How to Integrate API's | 27.11.2017 |
 | Integrating API's - Studying Deployment | 11.12.2017 |
 | Deployment - Testing | 25.12.2017 |
+
+During the project, time spent on each day is calculated and saved. However, there are two problems related with the project plan. In the first place, these spent times did not assigned to tasks.
