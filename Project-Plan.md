@@ -8,7 +8,7 @@
 
 During the project, time spent on each day is calculated and saved. However, there are two problems related with the project plan. In the first place, these spent times did not assigned exactly to specific tasks while working. That is why probable tasks are included. In addition, estimated times are not determined exactly before each task.
 
-| Milestone   |      Due Date      |      Due Date      |      Due Date      |      Due Date      |
+| Task   |      Week      |      Date      |      Actual Minutes      |      Cumulative Minutes      |
 |----------|:-------------:|:-------------:|:-------------:|:-------------:|
 | Research on Web Server | 1 | 19.9.2017 | 45 | 45 |
 | Research on Web Server | 1 | 20.9.2017 | 51 | 96 |
