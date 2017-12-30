@@ -33,7 +33,7 @@ During the project, time spent on each day is calculated and saved. However, the
 | Implementation(Online Course) | 11 | 28.11.2017 | 56 | 1666 |
 | Implementation(Online Course) | 11 | 3.12.2017 | 323 | 1989 |
 | Implementation(Online Course) | 11 | 4.12.2017 | 141 | 2130 |
-| Backend Implementation |  | 9.12.2017 | 180 | 2310 |
+| Backend Implementation | 12 | 9.12.2017 | 180 | 2310 |
 | Backend Implementation | 12 | 10.12.2017 | 233 | 2543 |
 | Frontend Implementation | 12 | 11.12.2017 | 130 | 2673 |
 | Implementation | 13 | 16.12.2017 | 245 | 2918 |
